@@ -1,0 +1,9 @@
+name: cy_m01_exercice_3
+description: CY-M01 Exercice 3 - protection de l'ASCII étendu (256 caractères)
+version: 1.0.0
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  test: ^1.24.0
